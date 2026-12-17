@@ -1,0 +1,2 @@
+*.exe filter=lfs diff=lfs merge=lfs -text
+agy.exe filter=lfs diff=lfs merge=lfs -text
